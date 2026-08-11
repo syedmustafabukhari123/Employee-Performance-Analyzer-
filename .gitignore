@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.joblib
+backend/models/
+models/
+.pytest_cache/

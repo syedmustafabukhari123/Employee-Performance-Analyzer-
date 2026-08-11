@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Employee Pattern Analysis</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header><div><h1>Employee Performance Pattern Analysis</h1><p>PCA + K-Means unsupervised learning dashboard</p></div><span id="status">Connecting...</span></header>
+<main>
+<section class="intro"><h2>Explore performance patterns, not predictions</h2><p>PCA transforms correlated measurements into new principal components that retain variance. K-Means then groups employees with similar transformed patterns. No performance rating is used to build either model.</p></section>
+<section><h2>Dataset and PCA Overview</h2><div class="metrics" id="metrics"></div><p class="pca-note" id="pcaNote"></p></section>
+<section class="learning"><h2>Core Concepts</h2><p><b>Variance</b> measures spread. <b>Covariance</b> describes how measurements change together. <b>PC1</b> is the direction with the greatest variance; later components are orthogonal directions with remaining variance.</p><p><b>Feature selection</b> retains a smaller set of existing columns. <b>PCA</b> creates new columns, such as PC1 and PC2, from mathematical combinations of the original measurements. Scaling is essential because large numeric scales would otherwise dominate variance.</p></section>
+<section><h2>Analyze an Employee</h2><form id="analysisForm"><div id="fields" class="fields"></div><button type="submit">Analyze Employee</button><p id="formError" class="error"></p></form><div id="result"></div></section>
+</main><script src="js/app.js"></script></body></html>
